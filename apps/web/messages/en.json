@@ -1,0 +1,101 @@
+{
+  "errors": {
+    "globalErrorDefault": "An unexpected error occurred. Please try again later."
+  },
+  "notFound": {
+    "label": "Page Not Found",
+    "title": "This page does not exist",
+    "description": "The link may be outdated, or the page may have been moved. Return to the homepage or continue to investment products.",
+    "primaryCta": "Back to home"
+  },
+  "buttonBack": {
+    "back": "Back"
+  },
+  "brandName": {
+    "title": "Peiko"
+  },
+  "landing": {
+    "footer": {
+      "rights": "2026 Peiko. All rights reserved"
+    }
+  },
+  "walletLanding": {
+    "hero": {
+      "mockBadge": "Frontend wallet example",
+      "title": "Vault Wallet",
+      "description": "A production-style crypto wallet interface with portfolio overview, deposit address flow, send flow, network controls, and activity history. Built as a ready-to-adapt frontend example for wallet products."
+    },
+    "metrics": {
+      "portfolio": "Portfolio value",
+      "network": "Active network",
+      "stable": "Stable asset"
+    },
+    "insights": {
+      "title": "Network insights",
+      "network": "Network status",
+      "fee": "Estimated fee",
+      "address": "Wallet address",
+      "assetCount": "Assets tracked",
+      "topShare": "Top asset share"
+    },
+    "preview": {
+      "portfolio": "Portfolio",
+      "change24h": "24h change",
+      "demoWallet": "Example wallet",
+      "network": "Network",
+      "hideBalances": "Hide balances",
+      "assets": "Assets"
+    },
+    "actions": {
+      "send": "Send",
+      "receive": "Deposit",
+      "swap": "Swap",
+      "buy": "Buy"
+    },
+    "security": {
+      "title": "Security model",
+      "description": "The page presents a wallet interface example with product-grade flows, without touching private keys, wallet providers, or real transactions."
+    },
+    "activity": {
+      "title": "Wallet activity",
+      "description": "Example wallet operations returned by the API data layer.",
+      "empty": "No wallet activity yet.",
+      "type": {
+        "send": "Send",
+        "receive": "Receive",
+        "swap": "Swap",
+        "buy": "Buy"
+      },
+      "status": {
+        "completed": "Completed",
+        "pending": "Pending",
+        "failed": "Failed"
+      }
+    },
+    "sendDialog": {
+      "title": "Send assets",
+      "description": "Prepare a wallet transfer and add it to the example activity list.",
+      "network": "Network",
+      "asset": "Asset",
+      "address": "Recipient address",
+      "addressPlaceholder": "0x...",
+      "amount": "Amount",
+      "amountPlaceholder": "0.00",
+      "cancel": "Cancel",
+      "confirm": "Send",
+      "success": "Transfer example completed.",
+      "addressRequired": "Recipient address is required.",
+      "amountRequired": "Enter an amount greater than zero."
+    },
+    "receiveDialog": {
+      "title": "Deposit crypto",
+      "description": "Copy your wallet address for the selected network. Send only assets on this network to this address.",
+      "network": "Network",
+      "address": "Deposit address",
+      "loading": "Preparing address...",
+      "copy": "Copy deposit address",
+      "copied": "Address copied.",
+      "close": "Close"
+    }
+  }
+}
